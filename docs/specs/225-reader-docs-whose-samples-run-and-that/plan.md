@@ -103,54 +103,63 @@ tasks:
     covers: [AC-225.7, AC-225.8]
     parallel_safe: true
     depends_on: [r1]
+    done: true
   - id: t7
     title: "[pr2] Style guide and glossary page (site: Reference), synced and in the sidebar"
     files: [docs/STYLE-GUIDE.md, docs/GLOSSARY.md, site/scripts/sync-docs.mjs, site/astro.config.mjs]
     covers: [AC-225.8]
     parallel_safe: true
     depends_on: [r1]
+    done: true
   - id: d1
     title: "[pr2] Rewrite to the style bar with glossary links: quickstart, local cluster, watch a run"
     files: [docs/QUICKSTART.md, site/src/content/docs/get-started/local-cluster.md, site/src/content/docs/get-started/watch-a-run.mdx]
     covers: [AC-225.7, AC-225.8]
     parallel_safe: true
     depends_on: [t6, t7]
+    done: true
   - id: d2
     title: "[pr2] Rewrite to the style bar with glossary links: concepts pages"
     files: [site/src/content/docs/concepts/addons.md, site/src/content/docs/concepts/agents.md, site/src/content/docs/concepts/domain-model.md, site/src/content/docs/concepts/environments.md, site/src/content/docs/concepts/gitops-model.md, site/src/content/docs/concepts/guard-rails.md, site/src/content/docs/concepts/index.md, site/src/content/docs/concepts/secrets.md, site/src/content/docs/concepts/shapes.md]
     covers: [AC-225.7, AC-225.8]
     parallel_safe: true
     depends_on: [t6, t7]
+    done: true
   - id: d3
     title: "[pr2] Rewrite to the style bar with glossary links: scenarios pages"
     files: [site/src/content/docs/scenarios/addons-secrets-observability.md, site/src/content/docs/scenarios/adopt-existing.md, site/src/content/docs/scenarios/backup-and-restore.md, site/src/content/docs/scenarios/build-a-feature.md, site/src/content/docs/scenarios/extend-the-platform.md, site/src/content/docs/scenarios/harden-for-audit.md, site/src/content/docs/scenarios/index.md, site/src/content/docs/scenarios/own-clusters.md, site/src/content/docs/scenarios/project-management-app.md, site/src/content/docs/scenarios/promote-safely.md, site/src/content/docs/scenarios/ship-a-product.md]
     covers: [AC-225.7, AC-225.8]
     parallel_safe: true
     depends_on: [t6, t7]
+    done: true
   - id: d4
     title: "[pr2] Rewrite to the style bar with glossary links: docs guides A to M"
     files: [docs/ADOPTING.md, docs/ARCHITECTURE.md, docs/BACKUP-AND-RESTORE.md, docs/CLUSTERS.md, docs/DOMAIN-MODEL.md, docs/HOW-IT-WORKS.md, docs/autonomy.md, docs/console.md, docs/dispatch.md]
     covers: [AC-225.7, AC-225.8]
     parallel_safe: true
     depends_on: [t6, t7]
+    done: true
   - id: d5
     title: "[pr2] Rewrite to the style bar with glossary links: docs guides N to Z"
     files: [docs/REVIEWING-A-SPEC.md, docs/UPGRADES.md, docs/USER-JOURNEY.md, docs/templates.md, docs/unattended-delivery.md]
     covers: [AC-225.7, AC-225.8]
     parallel_safe: true
     depends_on: [t6, t7]
+    done: true
   - id: d6
     title: "[pr2] Rewrite to the style bar with glossary links: README, landing and the other site pages"
     files: [README.md, site/src/content/docs/index.mdx, site/src/content/docs/compare.md, site/src/content/docs/problem.md, site/src/content/docs/value.md, site/src/content/docs/vision/index.md]
     covers: [AC-225.7, AC-225.8]
     parallel_safe: true
     depends_on: [t6, t7]
+    done: true
   - id: e2
     title: "[pr2] Enforce the prose and glossary rules; changelog fragment"
     files: [scripts/check-docs.py, docs/changelog.d/225-reader-pages-read-well.added.md]
     covers: [AC-225.7, AC-225.8]
     parallel_safe: false
     depends_on: [d1, d2, d3, d4, d5, d6]
+    done: true
   # ---------------- PR 3: look ----------------
   - id: t8
     title: "[pr3] Build tests: no third-party request, copy buttons and titles (check-dist.mjs); theme contrast (contrast.mjs); wired into CI"
