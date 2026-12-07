@@ -143,3 +143,4 @@ Decisions that shape how the platform works, with the context and the alternativ
 | [142](142-red-missing-dependency-gets-one-dependency-task.md) | A red test that errors on a missing package, fixture or executable gets one dependency task, then escalates as environment |
 | [143](143-audit-reads-only-the-lock.md) | A dependency audit reads only the git-tracked lock files; cplat rejects a finding outside them |
 | [144](144-the-coordinator-diagnoses-in-a-subagent.md) | A coordinator hands a failed cplat step to one read-only Sonnet diagnose agent and acts on its verdict |
+| [145](145-platform-tokens-checked-by-their-holder.md) | Platform tokens are checked daily by the repo that holds them, via cplat tokens check filing one platform-token issue per secret |
