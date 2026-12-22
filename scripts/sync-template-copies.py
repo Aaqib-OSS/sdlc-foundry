@@ -35,6 +35,9 @@ COPIES: list[tuple[Path, Path]] = [
 ] + [
     (TEMPLATES / "service-python" / "scripts" / "deps.sh", TEMPLATES / "library-python" / "scripts" / "deps.sh"),   # #1625
 ] + [
+    (TEMPLATES / "service-python" / "scripts" / "image-reuse.sh", TEMPLATES / t / "scripts" / "image-reuse.sh")   # spec 255
+    for t in ("service-go", "service-java", "web-nextjs", "service-typescript", "service-dotnet")
+] + [
     (TEMPLATES / "service-dotnet" / name, TEMPLATES / "library-dotnet" / name)   # spec 221: one .NET deps recipe and style
     for name in ("scripts/deps.sh", ".editorconfig")
 ] + [
