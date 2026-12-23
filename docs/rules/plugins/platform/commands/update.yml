@@ -4,8 +4,9 @@ rules:
     class: practice
     source: "#476"
   - id: R3
-    text: "Never push or open a PR, because the update ends on a review branch the user reviews first."
+    text: "Never push or open a PR, because the update ends on a review branch the user reviews first; `--migrate` to 6.0 opens PRs as that review."
     class: practice
+    source: "spec 247, ADR-162"
   - id: R4
     text: "Never edit the update's result by hand, because the template is the source of truth."
     class: practice

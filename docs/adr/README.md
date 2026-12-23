@@ -160,6 +160,7 @@ Decisions that shape how the platform works, with the context and the alternativ
 | [159](159-rollback-pins-from-environment-history.md) | A rollback is a pin PR to a version the environment's own pin history shows, gated like a promotion, never a git revert |
 | [160](160-every-component-belongs-to-one-system.md) | Every component belongs to exactly one system, recorded in .platform-app.yml; a system repo holds one system; the system repo's template and shape are called system |
 | [161](161-workload-kind-from-keys.md) | A component's workload kind follows from its keys (schedule makes a CronJob), never from a type |
+| [162](162-cluster-repo-owns-operators.md) | From 6.0 the cluster repo is the single owner of a cluster's operators; a system repo installs none |
 | [163](163-headless-sessions-stream-json.md) | Headless claude sessions run with --output-format stream-json --verbose; cplat renders the result event back to today's text log and reads rate-limit events on the side |
 | [164](164-docs-site-structure-checked-from-the-config.md) | The docs site's sidebar, redirects and run figures are checked in CI: every page in one sidebar group, every published URL kept or redirected, run figures generated from the performance record |
 | [165](165-public-json-outputs.md) | Six cplat --json outputs are public; docs/JSON-OUTPUTS.md is their schema, checked against the outputs and against the latest release's page |

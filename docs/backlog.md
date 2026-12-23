@@ -15,7 +15,7 @@ Items specified in the PRD but not built are listed after the table, so the gaps
 | Spec | Priority | Status | Criteria | Tracks |
 |---|---|---|---|---|
 | [224-a-merge-queue-tests-ready-e2e-changes](specs/224-a-merge-queue-tests-ready-e2e-changes/spec.md) — A merge queue tests ready e2e changes together | P1 | approved | 8 |  |
-| [247-every-system-that-deploys-is-listed-by-a](specs/247-every-system-that-deploys-is-listed-by-a/spec.md) — Every system that deploys is listed by a cluster repo | P1 | approved | 11 |  |
+| [247-every-system-that-deploys-is-listed-by-a](specs/247-every-system-that-deploys-is-listed-by-a/spec.md) — Every system that deploys is listed by a cluster repo | P1 | building | 11 |  |
 | [259-workers-without-http-and-migrations](specs/259-workers-without-http-and-migrations/spec.md) — Workers without HTTP and migrations before rollout | P1 | approved | 10 |  |
 | [261-generated-repos-get-a-docs-step](specs/261-generated-repos-get-a-docs-step/spec.md) — Generated repos get a docs step | P1 | approved | 14 |  |
 | [266-a-pr-that-conflicts-with-main-goes-back](specs/266-a-pr-that-conflicts-with-main-goes-back/spec.md) — A PR that conflicts with main goes back to re-plan | P1 | approved | 10 |  |
